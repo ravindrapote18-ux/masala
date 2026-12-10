@@ -1,0 +1,7 @@
+{
+  "appId": "com.masala.recipes",
+  "appName": "Masala",
+  "webDir": "www",
+  "backgroundColor": "#FBF6EE",
+  "android": { "allowMixedContent": false }
+}
